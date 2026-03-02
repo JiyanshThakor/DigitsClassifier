@@ -2,10 +2,6 @@
 
 **High-performance digit classification using an optimized Scikit-Learn Pipeline with PCA and XGBoost!**
 
-[![Accuracy](https://img.shields.io)](https://scikit-learn.org)
-[![Dataset](https://img.shields.io)](https://archive.ics.uci.edu)
-[![Python](https://img.shields.io/badge/Python-3.13-orange)](https://www.python.org/)
-
 ## 📌 Results
 
 | Metric | Value |
